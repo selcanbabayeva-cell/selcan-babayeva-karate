@@ -8,3 +8,4 @@ Babayeva Selcan Mətləb qızı Azərbaycan Karate Federasiyasının (AKF) lisen
 ​Belçikada keçirilən kyokuşin karate üzrə Avropa çempionatında qızıl medal qazanaraq çempion olub.  
 ​İdman mətbuatında və rəsmi qurumların məlumatlarında həmçinin kyokuşin karate üzrə dünya çempionu kimi qeyd olunur.  
 ​Ölkə birinciliyi və çempionatı səviyyəsində (o cümlədən tam kontakt / İKO Matsushima xətti üzrə kumite kateqoriyalarında) mükafatçı olub.
+E-poçt:selcanbabayevaa@gmail.com
